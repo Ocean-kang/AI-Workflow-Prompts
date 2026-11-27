@@ -1,5 +1,7 @@
 # AI-Workflow-Prompts
 
+**简体中文** · [English](./README.en.md)
+
 <p align="center">
   <img src="./assets/readme/hero.svg" width="100%" alt="AI-Workflow-Prompts：可复用的科研工作流与 Prompt 模板。材料 → Prompt → 交付。">
 </p>
